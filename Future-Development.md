@@ -1,6 +1,10 @@
 # Directions for Future Development
 
-"“Development platform vendors are expanding their value proposition beyond mobile apps and web development to meet user and industry demands,” said Jason Wong, research vice president at Gartner. “The result is the emergence of multiexperience development platforms, which are used in developing chat, voice, augmented reality (AR) and wearable experiences in support of the digital business.”"
+Immediate Development:
+The Habit Tracker allows users to track their habits on a daily basis. We intend to incorporate a calendar feature with weekly and monthly tracking capability. 
+
+Future Development that is cutting edge:
+“Development platform vendors are expanding their value proposition beyond mobile apps and web development to meet user and industry demands,” said Jason Wong, research vice president at Gartner. “The result is the emergence of multiexperience development platforms, which are used in developing chat, voice, augmented reality (AR) and wearable experiences in support of the digital business.”
 
 https://www.gartner.com/en/newsroom/press-releases/2019-04-04-gartner-says-the-future-of-app-development-is-multiex
 
